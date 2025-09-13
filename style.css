@@ -1,0 +1,71 @@
+/* Reset CSS Browser */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: hsl(217, 54%, 11%);
+  font-family: "Outfit", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  flex-direction: column;
+  margin: 0;
+  padding: 20px;
+}
+
+.card {
+  background-color: hsl(216, 50%, 16%);
+  border: solid 1px black;
+  border-radius: 8px;
+  box-shadow: 8px 8px 0 black;
+  flex: 1 1 300px;
+  max-width: 300px;
+  padding: 15px;
+  max-height: 450px;
+  margin: 30px;
+}
+
+.avatar img {
+  width: 40px;
+}
+
+.avatar .txt {
+  font-weight: bold;
+  font-size: 20px;
+  font-family: sans-serif;
+}
+
+.Equilibrium {
+  color: hsl(0, 0%, 100%);
+  width: 100px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.Equilibrium2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+img {
+  width: 100%;
+  border-radius: 8px;
+  height: auto;
+}
+
+h2 {
+  color: hsl(178, 100%, 50%);
+  font-weight: bold;
+  font-size: small;
+}
+
+p {
+  color: hsl(220, 15%, 55%);
+}
